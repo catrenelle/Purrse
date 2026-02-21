@@ -105,7 +105,7 @@ Purrse handles sensitive financial data and takes security seriously:
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/yourusername/Purrse.git
+   git clone https://github.com/catrenelle/Purrse.git
    cd Purrse
    ```
 
